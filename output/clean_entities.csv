@@ -1,0 +1,88 @@
+source_entity_id,entity_name,entity_type,registration_number,incorporation_date,country_new,country_code,state_code,status,industry,contact_email,last_update,created_at
+1056,Liberty Bank,Company,REG11109,2011-07-29,United States,US,TX,Pending,Finance,support@libertybank.com,2022-10-05,2026-12-20 13:50:36.951016
+1037,Northstar Ventures,Company,REG11223,2016-02-14,Malaysia,MY,,Pending,Finance,info@northstarventures.com,2022-10-03,2026-12-20 13:50:36.951016
+1088,Silverstar Partners,Partnership,REG21119,2012-06-25,United Kingdom,GB,ENG,Active,Finance,contact@silverstar.co.uk,2022-03-29,2026-12-20 13:50:36.951016
+1025,Starlink Group,Company,REG21456,2019-03-22,Singapore,SG,SG,Inactive,Technology,support@starlink.sg,2022-04-19,2026-12-20 13:50:36.951016
+1099,Lime Retail,Company,REG21767,2014-07-31,Australia,AU,,Active,Retail,lime@retail.com.au,2022-02-21,2026-12-20 13:50:36.951016
+1075,Lonestar Partners,Partnership,REG22122,2012-10-08,United States,US,TX,Active,Null,lone@starpartners.com,2022-01-15,2026-12-20 13:50:36.951016
+1033,Sunrise Healthcare,Nonprofit,REG22345,2013-07-07,United States,US,,Inactive,Healthcare,support@sunrisehealth.org,2021-12-15,2026-12-20 13:50:36.951016
+1047,Blue Ocean Shipping,Company,REG22445,2011-09-08,United States,US,,Active,Logistics,contact@blueocean.com,2022-04-29,2026-12-20 13:50:36.951016
+1085,Horizon Retailers,Company,REG22994,2015-06-28,India,IN,WB,Active,Retail,contact@horizonretail.in,2022-02-17,2026-12-20 13:50:36.951016
+1055,Evergreen Organics,Company,REG23455,2019-06-20,India,IN,,Active,Agriculture,info@evergreenorganic.in,2022-03-31,2026-12-20 13:50:36.951016
+1028,Meadowland Farms,Company,REG30001,2012-10-14,United States,US,,Active,Manufacturing,info@meadowlandfarms.com,2022-05-05,2026-12-20 13:50:36.951016
+1031,Greentech Innovations,Company,REG31245,2018-05-06,Canada,CA,,Active,Technology,info@greentech.ca,2022-01-04,2026-12-20 13:50:36.951016
+1089,Redgate Holdings,Company,REG32145,2014-09-14,Australia,AU,,Inactive,Holding,info@redgate.com.au,2021-11-24,2026-12-20 13:50:36.951016
+1007,Bluesky Holdings,Company,REG33212,2018-06-18,United Kingdom,GB,SCT,Active,Holding,,2021-11-22,2026-12-20 13:50:36.951016
+1046,Urban Estates,Company,REG33218,2013-02-28,Australia,AU,,Pending,Real Estate,info@urbanestates.au,2022-02-25,2026-12-20 13:50:36.951016
+1071,Starlogistics,Company,REG33332,2011-03-19,United States,US,NJ,Active,Logistics,contact@starlogistics.com,2022-02-20,2026-12-20 13:50:36.951016
+1019,Greenwave Trust,Trust,REG33445,2008-03-20,Canada,CA,BC,Active,Real Estate,trust@greenwave.ca,2022-05-27,2026-12-20 13:50:36.951016
+1036,Silver Line Trust,Trust,REG33456,2010-10-29,Canada,CA,,Active,Trust,trust@silverline.ca,2022-08-06,2026-12-20 13:50:36.951016
+1086,Newwave Shipping,Company,REG33742,2019-11-04,United States,US,,Active,Logistics,info@newwaveship.com,2022-05-25,2026-12-20 13:50:36.951016
+1096,Bluebell Trust,Trust,REG33817,2010-08-10,Australia,AU,SYD,Active,Trust,info@bluebelltrust.au,2022-05-30,2026-12-20 13:50:36.951016
+1032,Blue Horizon Partners,Partnership,REG41234,2015-11-30,Australia,AU,,Active,Finance,contact@bluehorizon.com.au,2022-02-22,2026-12-20 13:50:36.951016
+1014,Ironbank Ltd,Company,REG43012,2018-08-13,United States,US,NY,Active,Finance,hello@ironbank.com,2022-03-30,2026-12-20 13:50:36.951016
+1078,Metropolis Holdings,Company,REG43105,2017-09-22,Australia,AU,,Inactive,Holding,support@metropolis.com.au,2021-11-12,2026-12-20 13:50:36.951016
+1053,Newage Analytics,Company,REG43211,2018-02-10,United Kingdom,GB,,Active,Technology,info@newageanalytics.co.uk,2022-05-22,2026-12-20 13:50:36.951016
+1068,Oasis Holdings,Company,REG43289,2015-12-21,Australia,AU,,Inactive,Holding,contact@oasisholdings.au,2021-12-23,2026-12-20 13:50:36.951016
+1060,Prestige Autos,Company,REG43321,2017-07-01,Australia,AU,,Active,Manufacturing,info@prestigeauto.au,2022-04-03,2026-12-20 13:50:36.951016
+1093,Peachfarm Holdings,Company,REG44119,2013-05-13,India,IN,,Active,Agriculture,peach@farmhold.in,2022-09-01,2026-12-20 13:50:36.951016
+1040,Freshfarm Organics,Company,REG44312,2013-04-17,India,IN,,Active,Manufacturing,info@freshfarm.in,2022-07-05,2026-12-20 13:50:36.951016
+1020,Starlight Group,Company,REG49871,2012-05-19,United Kingdom,GB,WLS,Active,Manufacturing,,2022-02-06,2026-12-20 13:50:36.951016
+1041,Golden Gate Trust,Trust,REG55009,2011-06-26,United States,US,,Inactive,Trust,goldengate.me,2021-11-20,2026-12-20 13:50:36.951016
+1038,Windsor Holdings,Company,REG55412,2019-05-01,United Kingdom,GB,,Active,Holding,contact@windsorholdings.co.uk,2022-04-18,2026-12-20 13:50:36.951016
+1057,Rising Star Ventures,Partnership,REG55432,2014-05-01,Singapore,SG,,Active,Finance,contact@risingstar.sg,2022-04-14,2026-12-20 13:50:36.951016
+1023,Redleaf Ventures,Partnership,REG55433,2017-06-05,Canada,CA,AB,Active,Retail,info@redleaf.ca,2022-03-15,2026-12-20 13:50:36.951016
+1092,Tiger Innovations,Company,REG55591,2018-02-02,Germany,DE,,Active,Technology,info@tigerinnov.com,2022-06-21,2026-12-20 13:50:36.951016
+1048,Summerfield Ventures,Partnership,REG55667,2016-05-14,United Kingdom,GB,,Active,Finance,info@summerfield.co.uk,2022-03-22,2026-12-20 13:50:36.951016
+1009,Suntech Industries,Company,REG55789,2015-10-03,Australia,AU,NSW,Active,Technology,contact@suntech.com.au,2022-04-24,2026-12-20 13:50:36.951016
+1052,Silverstone Trust,Trust,REG56012,2010-11-11,Canada,CA,,Active,Real Estate,trust@silverstone.ca,2022-05-04,2026-12-20 13:50:36.951016
+1002,Fastfinance Ltd,Company,REG56432,2014-06-12,Singapore,SG,SG,Inactive,Finance,contact@fastfin.sg,2022-01-02,2026-12-20 13:50:36.951016
+1042,Lunar Tech,Company,REG63422,2018-12-16,Singapore,SG,,Active,Technology,contact@lunartech.sg,2022-01-06,2026-12-20 13:50:36.951016
+1069,Nextgen Technologies,Company,REG65443,2017-05-27,Singapore,SG,,Active,Technology,info@nextgentech.sg,2022-06-29,2026-12-20 13:50:36.951016
+1034,Quantum Solutions,Company,REG67489,2017-09-18,United Kingdom,GB,,Active,Technology,info@quantumsol.com,2022-12-05,2026-12-20 13:50:36.951016
+1049,Green Valley Farms,Company,REG67789,2014-07-25,India,IN,,Active,Agriculture,contact@greenvalley.in,2022-03-06,2026-12-20 13:50:36.951016
+1064,Bluelight Media,Company,REG72234,2018-09-04,United States,US,,Active,Technology,info@bluelightmedia.com,2022-05-29,2026-12-20 13:50:36.951016
+1082,Prime Traders,Company,REG73219,2014-03-19,India,IN,TN,Active,Trading,info@primetraders.in,2022-09-05,2026-12-20 13:50:36.951016
+1074,Future Vision Corp,Company,REG73284,2019-06-21,United Kingdom,GB,GB,Active,Technology,contact@futurevision.co.uk,2022-04-28,2026-12-20 13:50:36.951016
+1059,Alpine Developments,Company,REG75003,2013-05-19,United Kingdom,GB,SCOT,Active,Real Estate,contact@alpinedev.co.uk,2022-07-06,2026-12-20 13:50:36.951016
+1066,Sunflower Trading,Company,REG75219,2012-07-14,India,IN,MUM,Active,Trading,info@sunflowertrading.in,2022-01-17,2026-12-20 13:50:36.951016
+1016,Silverline Holdings,Company,REG76234,2019-12-31,Germany,DE,BY,Inactive,Holding,,2022-01-27,2026-12-20 13:50:36.951016
+1094,Startech Ventures,Company,REG77741,2016-04-20,Singapore,SG,SG,Active,Technology,support@startech.sg,2022-06-27,2026-12-20 13:50:36.951016
+1054,Sunset Hotels,Company,REG78645,2013-03-13,Australia,AU,,Active,Hospitality,contact@sunsethotels.com.au,2022-01-18,2026-12-20 13:50:36.951016
+1039,Pioneer Retail,Company,REG78934,2012-08-22,Australia,AU,,Active,Retail,pioneer@retail.com.au,2022-02-19,2026-12-20 13:50:36.951016
+1061,Redsun Innovations,Company,REG80123,2015-10-21,Germany,DE,BY,Active,Technology,info@redsun.de,2022-11-05,2026-12-20 13:50:36.951016
+1100,Golden Group,Company,REG82344,2016-06-12,Canada,CA,,Inactive,Holding,info@goldengroup.ca,2021-06-11,2026-12-20 13:50:36.951016
+1065,Growth Ventures,Partnership,REG83211,2014-02-25,United Kingdom,GB,,Active,Finance,contact@growthventures.uk,2022-03-19,2026-12-20 13:50:36.951016
+1077,Radiant Retail,Company,REG87007,2020-11-02,India,IN,MH,Active,Retail,contact@radiantretail.in,2022-06-16,2026-12-20 13:50:36.951016
+1035,Ecobuild Ltd,Company,REG87945,2014-03-05,Singapore,SG,,Active,Real Estate,contact@ecobuild.sg,2022-01-28,2026-12-20 13:50:36.951016
+1081,Elevate Construction,Company,REG88234,2011-07-07,Singapore,SG,,Active,Construction,contact@elevateconst.sg,2022-04-30,2026-12-20 13:50:36.951016
+1073,Urban Foods,Company,REG88442,2016-03-14,Australia,AU,,Active,Manufacturing,info@urbanfoods.au,2022-03-02,2026-12-20 13:50:36.951016
+1011,Global Foods,Company,REG88765,2012-05-11,United States,US,IL,Active,Manufacturing,support@globalfoods.com,2022-03-05,2026-12-20 13:50:36.951016
+1027,Opallogistics,Company,REG88888,2016-12-07,United Kingdom,GB,,Active,Trading,contact@opallog.co.uk,2022-02-13,2026-12-20 13:50:36.951016
+1070,Coral Farms,Company,REG89809,2014-03-11,India,IN,KARN,Pending,Agriculture,support@coralfarms.in,2022-04-16,2026-12-20 13:50:36.951016
+1012,Eagle Logistics,Company,REG90023,2013-02-15,United Kingdom,GB,NIR,Inactive,Trading,contact@eaglelogistics.co.uk,2022-01-16,2026-12-20 13:50:36.951016
+1003,Pineview Foundation,Nonprofit,REG90088,2011-07-30,United Kingdom,GB,ENG,Pending,Charity,,2022-10-01,2026-12-20 13:50:36.951016
+1058,Oceanic Trading,Company,REG90812,2012-02-08,Canada,CA,,Active,Trading,info@oceanictrading.ca,2022-02-23,2026-12-20 13:50:36.951016
+1079,Starbright Innovations,Company,REG98101,2013-11-15,Germany,DE,HH,Active,Technology,info@starbright.de,2022-05-17,2026-12-20 13:50:36.951016
+1045,Maple Leaf Traders,Company,REG98721,2017-11-26,Canada,CA,ON,Active,Trading,contact@mapleleaf.ca,2022-05-15,2026-12-20 13:50:36.951016
+1097,Zen Construction,Company,REG99098,2016-04-18,United States,US,AZ,Pending,Construction,zen@construction.com,2022-12-03,2026-12-20 13:50:36.951016
+1091,Blue Sky Consulting,Company,REG99877,2015-08-18,Canada,CA,,Pending,Consulting,contact@bluesky.ca,2022-05-03,2026-12-20 13:50:36.951016
+1050,Horizon Solutions,Company,REG99910,2012-01-30,Singapore,SG,,Inactive,Consulting,support@horizon.sg,2021-05-12,2026-12-20 13:50:36.951016
+1080,Cosmos Nonprofit,Nonprofit,,2017-12-18,United Kingdom,GB,ENG,Pending,Charity,info@cosmosnp.org,2022-11-02,2026-12-20 13:50:36.951016
+1044,Crystal Health,Nonprofit,,2014-12-09,United Kingdom,GB,,Active,Healthcare,support@crystalhealth.org,2022-01-30,2026-12-20 13:50:36.951016
+1083,Crystal Ventures,Partnership,,2016-01-24,Canada,CA,,Inactive,Finance,contact@crystalventures.ca,2021-12-18,2026-12-20 13:50:36.951016
+1005,Eastside Retailers,Partnership,,2014-01-12,United States,US,NY,Active,Retail,eastside@example.com,2022-01-25,2026-12-20 13:50:36.951016
+1024,Eastwind Trading,Company,,2011-05-12,Australia,AU,VIC,Active,Trading,contact@eastwind.com,2022-05-20,2026-12-20 13:50:36.951016
+1095,Emerald Partners,Partnership,,2012-09-15,United Kingdom,GB,ENG,Inactive,Finance,contact@emeraldpartners.co.uk,2021-12-21,2026-12-20 13:50:36.951016
+1051,Everest Construction,Company,,2015-05-19,United States,US,CA,Active,Construction,contact@everestbuild.com,2022-02-16,2026-12-20 13:50:36.951016
+1090,Goldennonprofit,Nonprofit,,2011-02-07,United States,US,,Active,Charity,info@goldennonprofit.org,2022-12-01,2026-12-20 13:50:36.951016
+1076,Maple Trust,Trust,,2014-01-12,Canada,CA,ON,Active,Real Estate,trust@mapletrust.ca,2022-03-24,2026-12-20 13:50:36.951016
+1067,Northangle Nonprofit,Nonprofit,,2013-11-09,United States,US,,Active,Charity,info@northangle.org,2022-01-05,2026-12-20 13:50:36.951016
+1017,Nova Nonprofit,Nonprofit,,2020-11-11,United States,US,FL,Active,Charity,info@novanonprofit.org,2022-10-06,2026-12-20 13:50:36.951016
+1013,Oceana Group,Trust,,2011-08-07,Singapore,SG,SG,Active,Retail,,2022-02-25,2026-12-20 13:50:36.951016
+1084,Opal Trust,Trust,,2012-11-10,Australia,AU,,Active,Trust,info@opaltrust.au,2022-01-21,2026-12-20 13:50:36.951016
+1018,Pacific Traders,Company,,2013-07-17,Singapore,SG,SG,Active,Trading,pac.traders@pacific.sg,2022-11-02,2026-12-20 13:50:36.951016
+1098,Palm Nonprofit,Nonprofit,,2019-01-19,India,IN,,Active,Charity,info@palmnp.org,2022-09-04,2026-12-20 13:50:36.951016
+1072,Sunhill Trust,Trust,,2010-02-10,Canada,CA,,Active,Trust,info@sunhilltrust.ca,2022-05-21,2026-12-20 13:50:36.951016
+1062,Teal Trust,Trust,,2012-12-27,Canada,CA,AB,Inactive,Trust,trust@tealtrust.ca,2021-11-30,2026-12-20 13:50:36.951016
+1008,Vivo Trading,Company,,2020-04-17,United States,US,TX,Active,Trading,,2022-09-03,2026-12-20 13:50:36.951016

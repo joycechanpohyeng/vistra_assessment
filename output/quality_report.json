@@ -1,0 +1,31 @@
+{
+  "input_records": 100,
+  "deduplicated_records": 96,
+  "duplicate_rows_removed": 1,
+  "duplicate_conflict_records": 3,
+  "accepted_records": 87,
+  "rejected_records": 9,
+  "mysql_loaded_records": 87,
+  "null_counts_before": {
+    "EntityID": 0,
+    "EntityName": 0,
+    "EntityType": 1,
+    "RegistrationNumber": 23,
+    "IncorporationDate": 4,
+    "Country": 1,
+    "CountryCode": 1,
+    "State": 54,
+    "StateCode": 52,
+    "Status": 2,
+    "Industry": 1,
+    "ContactEmail": 10,
+    "LastUpdate": 6
+  },
+  "rejection_reasons": {
+    "missing_or_invalid_status": 1,
+    "missing_or_invalid_incorporation_date": 3,
+    "missing_or_invalid_last_update": 4,
+    "invalid_or_missing_entity_type;missing_or_invalid_incorporation_date;missing_or_invalid_country_code;missing_or_invalid_status;missing_or_invalid_last_update": 1,
+    "duplicate_registration_conflicting_incorporation_date": 3
+  }
+}

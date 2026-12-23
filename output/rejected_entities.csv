@@ -1,0 +1,13 @@
+source_entity_id,entity_name,entity_type,registration_number,incorporation_date,country_new,country_code,state_code,status,industry,contact_email,last_update,created_at,source_entity_id,reject_reason
+1010,Northstar Ventures,Partnership,REG20773,2009-09-25,Canada,CA,QBC,,Finance,,2021-12-19,2026-12-20 13:50:37.667234,1010,missing_or_invalid_status
+1087,Futuretech Ltd,Company,REG44321,,Singapore,SG,,Pending,Technology,support@futuretech.sg,2022-08-06,2026-12-20 13:50:37.667234,1087,missing_or_invalid_incorporation_date
+1022,Quantum Finance,Company,REG76543,2010-09-12,Germany,DE,HE,Pending,Finance,quantum@finance.de,,2026-12-20 13:50:37.667234,1022,missing_or_invalid_last_update
+1006,Greenridge Trust,Trust,REG88722,,Canada,CA,ON,Active,Real Estate,trust@greenridge.com,2022-11-03,2026-12-20 13:50:37.667234,1006,missing_or_invalid_incorporation_date
+1063,Happy Homes,Company,REG98432,,India,IN,,Pending,Real Estate,support@happyhomes.in,2022-09-02,2026-12-20 13:50:37.667234,1063,missing_or_invalid_incorporation_date
+1026,Bluewater Holdings,Trust,,2021-09-17,United Kingdom,GB,ENG,Active,Real,,,2026-12-20 13:50:37.667234,1026,missing_or_invalid_last_update
+1021,Bright Future Charity,Nonprofit,,2015-10-10,United States,US,TX,Inactive,Charity,contact@brightfuture.org,,2026-12-20 13:50:37.667234,1021,missing_or_invalid_last_update
+1015,Megaware Tech,Company,,2016-04-21,India,IN,MH,Pending,Technology,contact@megaware.in,,2026-12-20 13:50:37.667234,1015,missing_or_invalid_last_update
+1043,Truenorth Partners,,,,,,,,,,,2026-12-20 13:50:37.667234,1043,invalid_or_missing_entity_type;missing_or_invalid_incorporation_date;missing_or_invalid_country_code;missing_or_invalid_status;missing_or_invalid_last_update
+1029,Acme Manufacturing,Company,REG10234,2010-12-05,United States,US,,Active,Manufacturing,info@acmemfg.com,2022-06-15,2026-12-20 13:50:37.667234,1029,duplicate_registration_conflicting_incorporation_date
+1004,Acme Manufacturing,Company,REG10234,2010-05-12,United States,US,CA,Active,Manufacturing,info@acmemfg.com,,2026-12-20 13:50:37.667234,1004,duplicate_registration_conflicting_incorporation_date
+1001,Acme Manufacturing,Company,REG10234,2010-12-05,United States,US,CA,Active,Manufacturing,info@acmemfg.com,2022-06-15,2026-12-20 13:50:37.667234,1001,duplicate_registration_conflicting_incorporation_date

@@ -48,4 +48,3 @@ Spark writes CSV output as directories containing part files:
 - When registration number is absent, only an exact entity name + incorporation date + country-code key is considered a duplicate.
 - Missing/invalid mandatory target fields and invalid email formats move to further monitoring. Optional fields such as state code, industry and contact email may remain null.
 - Source `EntityID` is retained as `source_entity_id` for traceability
-
