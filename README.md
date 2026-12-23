@@ -1,6 +1,6 @@
 # Vistra GEP Data Engineer Assignment — PySpark implementation
 
-This project implements a batch ETL pipeline for the supplied legacy entity data. It uses **PySpark** for ingestion, standardisation, duplicate handling, validation and output generation. MySQL loading is optional and requires a configured JDBC connection.
+This project implements a batch ETL pipeline for the supplied legacy entity data. It uses **PySpark** for ingestion, standardisation, duplicate handling, validation and output generation. 
 
 ## Project structure
 
