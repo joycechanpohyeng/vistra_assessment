@@ -1,0 +1,11 @@
+app:
+  name: vistra-gep-legacy-to-ems
+  input_path: data/legacy_entities.csv
+  output_dir: output
+  shuffle_partitions: 4
+mysql:
+  # Set MYSQL_URL, e.g. jdbc:mysql://localhost:3306/vistra?user=...&password=...
+  jdbc_url: ""
+  table: entities
+  driver: com.mysql.cj.jdbc.Driver
+  # Set MYSQL_USER and MYSQL_PASSWORD as environment variables.
